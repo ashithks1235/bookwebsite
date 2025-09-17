@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<div>
+<div>
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./assets/logo.png" alt="logo" class="me-2">
+      </a>
+
+      <!-- Toggle button for mobile -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#authors">My Authors</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#collection">Collection</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="#about">About Us</a>
+          </li>
+        </ul>
+
+        <!-- Buttons -->
+        <div class="d-flex">
+          <button type="button" class="btn btn-xl btn-light btn-outline-warning  me-1 rounded-pill" data-bs-toggle="modal" data-bs-target="#exampleModal" style="width: 100px;">
+            Login
+          </button>
+          <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">Login</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  ...
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                  <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button type="button" class="btn btn-warning btn-outline-light rounded-pill" data-bs-toggle="modal" data-bs-target="#exampleModal"style="width: 100px;">
+            Sign Up
+          </button>
+          <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="exampleModalLabel">Sign Up</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  ...
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                  <button type="button" class="btn btn-primary">Save changes</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+</div>
+<div id="home" class="container-fluid">
+  <div class="row">
+    <div class="col-lg-2">
+    </div>
+    <div class="col-lg-8">
+      <h1 class="mainheading fw-bold fs-1 text-center pt-5">Discover Authors and Their Contributions Effortlessly</h1>
+      <p class="text-center pt-5">Welcome to Author's Trace, your go-to platform for exploring author's contributions to books.<br> Search for forewords and endorsements with ease</p>
+      <div class="d-flex justify-content-center">
+        <button type="button" class="btn btn-warning btn-outline-light rounded-pill" data-bs-toggle="modal" data-bs-target="#exampleModal" style="width: 140px;">
+          Search
+        </button>
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Search</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+              </div>
+              <div class="modal-body">
+                ...
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <button type="button" class="btn btn-primary">Save changes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-light btn-outline-warning  ms-2 rounded-pill" style="width: 140px;"><i class="fa-solid fa-play"></i>Watch video</button>
+      </div>
+    </div>
+    <div class="col-lg-2">
+    </div>
+  </div>
+</div>
+<div>
+  <div class="row pt-5">
+    <div class="col-lg-3"></div>
+    <div class="col-lg-6">
+      <img style="width: 100%;" src="./assets/hero.png" alt="">
+    </div>
+    <div class="col-lg-3"></div>
+  </div>
+</div>
+<div>
+  <div class="row pt-5">
+    <div class="col-lg-4"></div>
+    <div class="col-lg-1">
+      <img style="width: 200px;" src="./assets/logo1-removebg-preview.png" alt="">
+    </div>
+    <div class="col-lg-1">
+      <img style="width: 300px;" src="./assets/logo2-removebg-preview.png" alt="">
+    </div>
+    <div class="col-lg-1 ps-5">
+      <img style="width: 300px;" src="./assets/logo3-removebg-preview.png" alt="">
+    </div>
+    <div class="col-lg-4"></div>
+  </div>
+</div>
+<div id="authors">
+  <div class="row">
+    <div class="col-lg-6">
+      <div class="row">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-3">
+          <img src="./assets/book1.jpg" alt="">
+        </div>
+        <div class="col-lg-3">
+          <img src="./assets/book2.jpg" alt="">
+        </div>
+        <div class="col-lg-3">
+          <img src="./assets/book3 (2).jpg" alt="">
+        </div>
+        <div class="col-lg-1"></div>
+      </div>
+      <div class="row">
+        <div class="col-lg-1"></div>
+        <div class="col-lg-3">
+          <img src="./assets/book4 (1).jpg" alt="">
+        </div>
+        <div class="col-lg-3">
+          <img src="./assets/book5 (1).webp" alt="">
+        </div>
+        <div class="col-lg-3">
+          <img src="./assets/book6.jpg" alt="">
+        </div>
+        <div class="col-lg-1"></div>
+      </div>
+    </div>
+    <div class="col-lg-5">
+      <h2 class="mainheading ps-3 fw-bold">Find Your Books<br>With Us</h2>
+      <p class="ps-3">At Book Nook, we belive every story has the power to transform whether you're escaping into an epic fantasy, diving deep into real-life adventures.</p>
+      <ul>
+        <li>Improves Focus and Concentration: Reading helps train your brain to focus on one thing for an extended period.</li>
+        <li>Expands Vocabulary: Books introduce you to new words, phrases, and styles of expression</li>
+        <li>Enhances Imagination and Creativity: Books let your mind expolre new words, ideas, and perspectives</li>
+      </ul>
+      <div class="row ps-4">
+        <div class="col-lg-3">
+          <h1>80</h1>
+          <p>Book<br>Best Sales</p>
+        </div>
+        <div class="col-lg-3">
+          <h1>60</h1>
+          <p>Books<br>For Coming</p>
+        </div>
+        <div class="col-lg-3">
+          <h1>200</h1>
+          <p>Books<br>Trendy Products</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div id="collection">
+  <div class="text-center pt-5">
+  <h2 class="mainheading fw-bold">Trending This Week</h2>
+  <p>At Book Nook, we belive evry story has the power to transform <br> whether you're escaping into an epic fantasy</p>
+  </div>
+  <div class="row">
+    <div class="col-lg-2"></div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book7.jpg" alt="">
+      <h3 class="mainheading fs-5">How Fire Runs</h3>
+      <p>Charles Dodd White</p>
+      <a href="https://www.amazon.com/Fire-Runs-Charles-Dodd-White/dp/0804012288" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book8 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">He Was There</h3>
+      <p>Christina Dooley</p>
+      <a href="https://www.amazon.in/He-Was-There-Danger-Destiny/dp/1734039035" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book9 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">Burning Ground</h3>
+      <p>D.A.Galloway</p>
+      <a href="https://www.amazon.com/-/es/D-Galloway-ebook/dp/B094YM9R4D" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book10 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">In Another Life</h3>
+      <p>Taylor Jenkins</p>
+      <a href="https://www.amazon.in/Maybe-Another-Life-Taylor-Jenkins/dp/1476776881" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2"></div>
+  </div>
+  <div class="row pt-3">
+    <div class="col-lg-2"></div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book11 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">Truevine</h3>
+      <p>Beth Macy</p>
+      <a href="https://www.amazon.in/-/hi/Beth-Macy/dp/0316337528" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book12 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">Since We Fell</h3>
+      <p>Dennis Lehane</p>
+      <a href="https://www.amazon.in/Since-We-Fell-Dennis-Lehane-ebook/dp/B01M312NB9" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book13 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">The Wrong Unit</h3>
+      <p>Rob Dircks</p>
+      <a href="https://www.amazon.in/Wrong-Unit-Novel-Rob-Dircks/dp/0692720995" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2 text-center">
+      <img class="rounded" src="./assets/book14 (1).jpg" alt="">
+      <h3 class="mainheading fs-5">The Fouth Girl</h3>
+      <p>Wendy Corsi Staur</p>
+      <a href="https://www.amazon.in/Fourth-Girl-Wendy-Corsi-Staub/dp/1662523815" class="btn btn-warning btn-outline-light rounded-pill" tabindex="-1" role="button" aria-disabled="true">Buy Now</a>
+    </div>
+    <div class="col-lg-2"></div>
+  </div>
+</div>
+<div id="about">
+  <div class="row pt-5">
+    <div class="col-lg-4 text-center">
+      <h1 class="mainheading fs-1">Why Choose Us</h1>
+    </div>
+    <div class="col-lg-8 text-center">
+      <p>Author's Trace Offers A Comprehensive Database For Exploring Author <br> Contributions To Books From Forewords To Endorsements, <br> Find Everything In One Place.</p>
+    </div>
+  </div>
+  <div class="row text-center pt-5">
+    <div class="col-lg-4 border">
+      <i class="fa-solid fa-money-check-dollar"></i>
+      <h1>100% Money Back</h1>
+      <p class="pt-4">This guarantee ensures that your investment is<br> completely risk-free, giving you peace of mind <br>and confidence when choosing us.</p>
+    </div>
+    <div class="col-lg-4 border">
+      <i class="fa-solid fa-truck-fast"></i>
+      <h1>Free Shipping</h1>
+      <p class="pt-4">Enjoy free shipping on all orders with no hidden costs.<br> We make sure your products are delivered safely and<br> on time—without any extra charges.</p>
+    </div>
+    <div class="col-lg-4 border">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h1>Payment Secure</h1>
+      <p class="pt-4" >Shop with confidence—your transactions are 100% safe<br> and protected with advanced encryption and<br> trusted payment gateways.</p>
+    </div>
+  </div>
+</div>
+<footer class="d-flex bg-dark justify-content-evenly flex-column flex-md-row">
+  <div class="mt-5 text-light">
+      <h2 class="text-warning">ABOUT US</h2>
+      <P>Our Company</P>
+      <P>Our Management</P>
+      <P>Connections</P>
+      <P>Annual Reports</P>
+      <P>Our Network</P>
+  </div>
+  <div class="mt-5">
+      <h2 class="text-warning">SOCIAL MEDIA</h2>
+      <div class="d-flex column-gap-5 text-light">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-whatsapp"></i>
+      </div>
+  </div>
+</footer>
+</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
